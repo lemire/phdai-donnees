@@ -9,7 +9,7 @@ L'étude mesure le vocabulaire devenu plus fréquent depuis la diffusion des gra
 ## Les deux classeurs
 
 - [`donnees_phdai_soumission.xlsx`](donnees_phdai_soumission.xlsx) (environ 6 Mo). Classeur déposé avec l'article : 39 632 mémoires et thèses analysés, déposés de 2015 à 2026 dans cinq universités (UQAM, Université de Montréal, Université de Sherbrooke, HEC Montréal et Université McGill), dont 19 845 rédigés principalement en français. Le catalogue compte 43 001 documents.
-- [`donnees_phdai.xlsx`](donnees_phdai.xlsx) (environ 8 Mo). Même classeur, mis à jour après l'ajout de l'Université Laval : 50 122 mémoires et thèses analysés, six universités, dont 27 418 rédigés principalement en français. Le catalogue compte 53 709 documents. Cette version ajoute les feuilles `Partages` et `Partages_marqueurs`.
+- [`donnees_phdai.xlsx`](donnees_phdai.xlsx) (environ 8 Mo). Même classeur, mis à jour après l'ajout de l'Université Laval : 50 122 mémoires et thèses analysés, six universités, dont 27 418 rédigés principalement en français. Le catalogue compte 53 709 documents. Cette version ajoute les feuilles `Partages`, `Partages_marqueurs`, `Partages_bornes` et `Courbes_mots`.
 
 ## Contenu
 
@@ -21,8 +21,10 @@ La feuille `LISEZMOI_README` décrit chaque feuille, et la feuille `Dictionnaire
 | `Disciplines` | Table de correspondance entre les programmes ou départements et les douze groupes disciplinaires (grands domaines de l'OCDE). |
 | `Corpus`, `Corpus_flux`, `Exclusions` | Composition du corpus et étapes de sélection. |
 | `Lemmes_excedentaires`, `Trajectoires` | Lemmes dont la fréquence dépasse la tendance 2015–2022, avec leurs statistiques. |
+| `Courbes_mots` | Pour chaque lemme, la part annuelle des documents qui l'emploient et la tendance d'avant 2023. |
 | `Prevalence`, `Prevalence_locale` | Bornes inférieures de la part des textes touchés, par type de texte, année, saison, diplôme, discipline et université. |
 | `Placebo` | Tests de falsification. |
+| `Partages`, `Partages_marqueurs`, `Partages_bornes` | La procédure refaite sur 50 partages des documents tirés au hasard : bornes de chaque partage et stabilité des marqueurs. |
 | `Etalonnage` | Étalonnage de la borne avec des passages révisés par sept modèles de langue. |
 | `Genre_prevalence`, `Genre_couverture` | Résultats selon le genre estimé d'après le prénom (agrégats seulement). |
 
