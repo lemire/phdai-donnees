@@ -34,7 +34,7 @@ La feuille `Documents` donne, pour chaque mémoire ou thèse, le lien vers sa no
 
 ## Éthique
 
-Le classeur ne publie aucun score, compte de marqueurs ou indicateur pour un document individuel : la méthode mesure un changement d'ensemble et ne permet pas de juger un document. Il ne contient ni le nom des auteurs et des autrices des mémoires et des thèses ni leur genre estimé.
+Nous ne publions aucun score pour un document individuel : la méthode mesure un changement d'ensemble et ne permet pas de juger un document. Le classeur ne contient ni le nom des auteurs et des autrices des mémoires et des thèses ni leur genre estimé.
 
 ## Licence
 
